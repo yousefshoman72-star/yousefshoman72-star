@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="74" viewBox="0 0 840 74" fill="none">
+  <rect x="0.75" y="0.75" width="838.5" height="72.5" rx="12" fill="#09110d" stroke="#162c1f" stroke-width="1.2"/>
+
+  <g transform="translate(24,30)">
+    <rect x="0" y="0" width="5.5" height="5.5" rx="1.2" fill="#006d32"/>
+    <rect x="7" y="0" width="5.5" height="5.5" rx="1.2" fill="#39d353"/>
+    <rect x="0" y="7" width="5.5" height="5.5" rx="1.2" fill="#26a641"/>
+    <rect x="7" y="7" width="5.5" height="5.5" rx="1.2" fill="#0e4429"/>
+  </g>
+  <text x="48" y="41" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#5d806a">$ mail -s &quot;Hello Yousef&quot; <tspan fill="#f0f6fc">yousefshoman72@gmail.com</tspan></text>
+  <rect x="684" y="19" width="134" height="36" rx="8" fill="#0e4429" stroke="#26a641" stroke-width="1.1"/>
+  <text x="751" y="41.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#56e36e">Send Email -&gt;</text>
+</svg>
