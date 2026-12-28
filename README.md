@@ -1,56 +1,129 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm yousefshoman72-star</h1>
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 <em><em>✏️ 
-I'm an Artificial Intelligence and Bioinformatics student interested in Machine Learning, Deep Learning, Data Science, and Software Development. I enjoy exploring new technologies, building practical projects, improving my programming skills, and learning how AI can solve real-world problems.
-
-.</em></em>
-
-## 📊 GitHub Stats & Trophies
 <p align="center">
-  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=yousefshoman72-star"><img src="https://www.gitskins.com/api/section/stats?username=yousefshoman72-star&theme=github-dark&mode=dark" alt="yousefshoman72-star's GitHub Stats" width="49%" /></a> -->
-  <img src="https://streak-stats.demolab.com/?user=yousefshoman72-star&theme=nightowl&hide_border=true&cache_seconds=86400" alt="yousefshoman72-star's GitHub Streak"  />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E3A8A,100:06B6D4&height=210&section=header&text=Yousef%20Shoman&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Bioinformatics%20Student%20%7C%20Machine%20Learning%20%26%20Deep%20Learning&descAlignY=62&descSize=16" alt="Yousef Shoman Header" width="100%" />
 </p>
 
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=yousefshoman72-star&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=yousefshoman72-star&theme=github-dark&mode=dark" alt="yousefshoman72-star's GitHub Trophies" />
+  <a href="mailto:yousefshoman72@gmail.com">
+    <img src="https://img.shields.io/badge/Email-yousefshoman72%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Yousef Shoman" />
+  </a>
+  <a href="https://github.com/yousefshoman72-star?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Projects" />
+  </a>
 </p>
+
+---
+
+## 👋 About Me
+
+- 🎓 **Artificial Intelligence & Bioinformatics** student focused on **Machine Learning**, **Deep Learning**, **Computer Vision**, and **Data Science**.
+- 🧬 Interested in applying **AI & Multimodal Deep Learning** to healthcare, bioinformatics, and real-world decision-support problems.
+- 🛠️ I enjoy building practical end-to-end projects—from leak-free data pipelines and model evaluation to interactive web interfaces.
+- 🌱 Continuously leveling up my skills in **Deep Learning**, **Data Science**, and **Software Development**.
+- 📫 Reach me at **[yousefshoman72@gmail.com](mailto:yousefshoman72@gmail.com)**.
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/yousefshoman72-star/Multimodal-Skin-Cancer-Detection">🔬 Multimodal Skin Cancer Detection</a></h3>
+      <p>
+        Leak-free, research-grade <strong>Multimodal Deep Learning</strong> system for 6-class skin cancer classification on <strong>PAD-UFES-20</strong>, combining smartphone clinical images (<code>EfficientNetV2B2</code>) with patient clinical metadata via <strong>Gated Attention Fusion</strong>, 5-Fold CV, TTA, and a local <strong>Gradio</strong> UI.
+      </p>
+      <ul>
+        <li><strong>94.64%</strong> Macro ROC-AUC (Hold-Out Test Set)</li>
+        <li><strong>96.68%</strong> Cancer Sensitivity · <strong>93.38%</strong> Cancer vs. Non-Cancer Acc</li>
+        <li>Strict patient-disjoint <code>StratifiedGroupKFold</code> pipeline</li>
+      </ul>
+      <p>
+        <code>Python</code> · <code>TensorFlow/Keras</code> · <code>LightGBM</code> · <code>Scikit-learn</code> · <code>OpenCV</code> · <code>Gradio</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/yousefshoman72-star/the-grind">⚡ The Grind — Personal Life OS</a></h3>
+      <p>
+        An all-in-one personal productivity &amp; growth web application designed to organize daily habits, track a <strong>Data Science &amp; AI</strong> learning roadmap, practice languages (English &amp; German), analyze mood patterns, and run deep focus sessions.
+      </p>
+      <ul>
+        <li>Clean offline-first design with <code>localStorage</code> persistence</li>
+        <li>Interactive charts, vision board, and focus timers</li>
+        <li>Installable as a lightweight mobile web app</li>
+      </ul>
+      <p>
+        <code>HTML5</code> · <code>CSS3</code> · <code>JavaScript</code>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### Languages
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+</p>
+
+### Machine Learning, Deep Learning & Computer Vision
+<p>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/LightGBM-02569B?style=for-the-badge" alt="LightGBM" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+</p>
+
+### Data Science, Visualization & Deployment
+<p>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn" />
+  <img src="https://img.shields.io/badge/Gradio-FF7C00?style=for-the-badge&logo=gradio&logoColor=white" alt="Gradio" />
+</p>
+
+### Platforms & Workflow
+<p>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" alt="Google Colab" />
+  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge" alt="VS Code" />
+</p>
+
+---
+
+## 📊 GitHub Activity
+
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=yousefshoman72-star&theme=github-dark&mode=dark" alt="yousefshoman72-star's Activity Graph" />
+  <img src="https://streak-stats.demolab.com/?user=yousefshoman72-star&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Yousef Shoman's GitHub Streak" />
 </p>
 
-## 🛠️ Languages & Tools
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=yousefshoman72-star&theme=github-dark&mode=dark" alt="Yousef Shoman's GitHub Stats" />
+</p>
 
-> ## Programming Languages
-<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
+<p align="center">
+  <img height="260em" src="https://www.gitskins.com/api/section/heatmap?username=yousefshoman72-star&theme=github-dark&mode=dark" alt="Yousef Shoman's Contribution Heatmap" />
+</p>
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+---
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+## 📫 Connect With Me
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <a href="mailto:yousefshoman72@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-yousefshoman72%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
 
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20yousefshoman72-star" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-<div align="center">
-  <!---->
-</div>
-
-<p align="center"><sub>yousefshoman72-star</sub></p>
-
-<p align="center"><sub>yousefshoman72-star · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=yousefshoman72-star">GitSkins</a></sub></p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1E3A8A,100:0D1117&height=100&section=footer" alt="Footer Wave" width="100%" />
+</p>
